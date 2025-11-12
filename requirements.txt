@@ -1,0 +1,11 @@
+# No external dependencies required!
+# This project uses only Python standard library modules:
+# - json (data handling)
+# - smtplib (email sending)
+# - email.mime (email formatting)
+# - pathlib (file path handling)
+# - logging (logging)
+# - time (delays between emails)
+# - typing (type hints)
+
+# Python 3.6+ required

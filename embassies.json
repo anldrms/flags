@@ -1,0 +1,950 @@
+[
+  {
+    "country": "Afghanistan",
+    "city": "Ottawa",
+    "email": "consul@afghanemb-canada.net",
+    "address": "240 Argyle Avenue, Ottawa, ON K2P 1B9"
+  },
+  {
+    "country": "Albania",
+    "city": "Ottawa",
+    "email": "embassy.ottawa@mfa.gov.al",
+    "address": "130 Albert Street, Suite 302, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Algeria",
+    "city": "Ottawa",
+    "email": "info@embassyalgeria.ca",
+    "address": "500 Wilbrod Street, Ottawa, ON K1N 6N2"
+  },
+  {
+    "country": "Angola",
+    "city": "Ottawa",
+    "email": "info@angolaconsulate.ca",
+    "address": "189 Laurier Avenue East, Ottawa, ON K1N 6P1"
+  },
+  {
+    "country": "Argentina",
+    "city": "Toronto",
+    "email": "ctoro@mrecic.gov.ar",
+    "address": "2000 Peel Street, Suite 600, Montreal, QC H3A 2W5"
+  },
+  {
+    "country": "Armenia",
+    "city": "Ottawa",
+    "email": "armembassycanada@mfa.am",
+    "address": "7 Delaware Avenue, Ottawa, ON K2P 0Z2"
+  },
+  {
+    "country": "Australia",
+    "city": "Ottawa",
+    "email": "info.ottawa@dfat.gov.au",
+    "address": "50 O'Connor Street, Suite 710, Ottawa, ON K1P 6L2"
+  },
+  {
+    "country": "Austria",
+    "city": "Ottawa",
+    "email": "ottawa-ob@bmeia.gv.at",
+    "address": "445 Wilbrod Street, Ottawa, ON K1N 6M7"
+  },
+  {
+    "country": "Azerbaijan",
+    "city": "Ottawa",
+    "email": "ottawa@mission.mfa.gov.az",
+    "address": "275 Slater Street, Suite 904, Ottawa, ON K1P 5H9"
+  },
+  {
+    "country": "Bahamas",
+    "city": "Ottawa",
+    "email": "ottawa@bahighco.com",
+    "address": "50 O'Connor Street, Suite 1313, Ottawa, ON K1P 6L2"
+  },
+  {
+    "country": "Bahrain",
+    "city": "Ottawa",
+    "email": "info@bahrainembassy.ca",
+    "address": "3502 International Drive NW, Washington, DC 20008"
+  },
+  {
+    "country": "Bangladesh",
+    "city": "Ottawa",
+    "email": "consular.ottawa@mofa.gov.bd",
+    "address": "275 Bank Street, Suite 302, Ottawa, ON K2P 2L6"
+  },
+  {
+    "country": "Barbados",
+    "city": "Ottawa",
+    "email": "ottawa@foreign.gov.bb",
+    "address": "130 Albert Street, Suite 1204, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Belarus",
+    "city": "Ottawa",
+    "email": "canada@mfa.gov.by",
+    "address": "130 Albert Street, Suite 600, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Belgium",
+    "city": "Ottawa",
+    "email": "ottawa@diplobel.fed.be",
+    "address": "360 Albert Street, Suite 820, Ottawa, ON K1R 7X7"
+  },
+  {
+    "country": "Belize",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.gov.bz",
+    "address": "1200 Waterfront Centre, 200 Burrard Street, Vancouver, BC V6C 3L6"
+  },
+  {
+    "country": "Benin",
+    "city": "Ottawa",
+    "email": "info@beninembassy.ca",
+    "address": "58 Glebe Avenue, Ottawa, ON K1S 2C3"
+  },
+  {
+    "country": "Bhutan",
+    "city": "Ottawa",
+    "email": "perm.newyork@mfa.gov.bt",
+    "address": "763 First Avenue, 3rd Floor, New York, NY 10017"
+  },
+  {
+    "country": "Bolivia",
+    "city": "Ottawa",
+    "email": "embolivia@bellnet.ca",
+    "address": "130 Albert Street, Suite 416, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "city": "Ottawa",
+    "email": "info@bhembassy.ca",
+    "address": "130 Albert Street, Suite 805, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Botswana",
+    "city": "Ottawa",
+    "email": "bohico@rogers.com",
+    "address": "1531-1533 New Hampshire Avenue NW, Washington, DC 20036"
+  },
+  {
+    "country": "Brazil",
+    "city": "Ottawa",
+    "email": "consular@brasembottawa.org",
+    "address": "450 Wilbrod Street, Ottawa, ON K1N 6M8"
+  },
+  {
+    "country": "Brunei",
+    "city": "Ottawa",
+    "email": "info@bruneiembassy.org",
+    "address": "3520 International Court NW, Washington, DC 20008"
+  },
+  {
+    "country": "Bulgaria",
+    "city": "Ottawa",
+    "email": "embassy@mfa.bg",
+    "address": "325 Stewart Street, Ottawa, ON K1N 6K5"
+  },
+  {
+    "country": "Burkina Faso",
+    "city": "Ottawa",
+    "email": "ambabf.canada@mae.gov.bf",
+    "address": "48 Range Road, Ottawa, ON K1N 8J4"
+  },
+  {
+    "country": "Burundi",
+    "city": "Ottawa",
+    "email": "ambabdi@burundi-embassy-canada.com",
+    "address": "325 Dalhousie Street, Suite 815, Ottawa, ON K1N 7G2"
+  },
+  {
+    "country": "Cambodia",
+    "city": "Ottawa",
+    "email": "contact@embassyofcambodiaottawa.org",
+    "address": "365 St. Andrew Street, Ottawa, ON K1N 5H3"
+  },
+  {
+    "country": "Cameroon",
+    "city": "Ottawa",
+    "email": "info@cameroon-embassy.ca",
+    "address": "170 Clemow Avenue, Ottawa, ON K1S 2B4"
+  },
+  {
+    "country": "Chile",
+    "city": "Ottawa",
+    "email": "ottawa@consulado.gob.cl",
+    "address": "50 O'Connor Street, Suite 1413, Ottawa, ON K1P 6L2"
+  },
+  {
+    "country": "China",
+    "city": "Toronto",
+    "email": "chinaconsul_tor_en@mfa.gov.cn",
+    "address": "240 St. George Street, Toronto, ON M5R 2P4"
+  },
+  {
+    "country": "Colombia",
+    "city": "Ottawa",
+    "email": "ottawa@cancilleria.gov.co",
+    "address": "360 Albert Street, Suite 1002, Ottawa, ON K1R 7X7"
+  },
+  {
+    "country": "Congo (Democratic Republic)",
+    "city": "Ottawa",
+    "email": "ambardcott@bellnet.ca",
+    "address": "18 Range Road, Ottawa, ON K1N 8J3"
+  },
+  {
+    "country": "Congo (Republic)",
+    "city": "Ottawa",
+    "email": "ambacongo.ottawa@bellnet.ca",
+    "address": "4891 Colorado Avenue NW, Washington, DC 20011"
+  },
+  {
+    "country": "Costa Rica",
+    "city": "Ottawa",
+    "email": "embacr-ca@rree.go.cr",
+    "address": "325 Dalhousie Street, Suite 407, Ottawa, ON K1N 7G2"
+  },
+  {
+    "country": "Croatia",
+    "city": "Ottawa",
+    "email": "croemb.ottawa@mvep.hr",
+    "address": "229 Chapel Street, Ottawa, ON K1N 7Y6"
+  },
+  {
+    "country": "Cuba",
+    "city": "Ottawa",
+    "email": "recepcion@embacuba.ca",
+    "address": "388 Main Street, Ottawa, ON K1S 1E3"
+  },
+  {
+    "country": "Cyprus",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.gov.cy",
+    "address": "2211 R Street NW, Washington, DC 20008"
+  },
+  {
+    "country": "Czech Republic",
+    "city": "Ottawa",
+    "email": "ottawa@embassy.mzv.cz",
+    "address": "251 Cooper Street, Ottawa, ON K2P 0G2"
+  },
+  {
+    "country": "Denmark",
+    "city": "Ottawa",
+    "email": "ottamb@um.dk",
+    "address": "47 Clarence Street, Suite 450, Ottawa, ON K1N 9K1"
+  },
+  {
+    "country": "Djibouti",
+    "city": "Ottawa",
+    "email": "info@djiboutiembassyus.org",
+    "address": "1156 15th Street NW, Suite 515, Washington, DC 20005"
+  },
+  {
+    "country": "Dominican Republic",
+    "city": "Ottawa",
+    "email": "info@drembassy.ca",
+    "address": "130 Albert Street, Suite 618, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Ecuador",
+    "city": "Ottawa",
+    "email": "info@ecuadorembassy.ca",
+    "address": "50 O'Connor Street, Suite 1311, Ottawa, ON K1P 6L2"
+  },
+  {
+    "country": "Egypt",
+    "city": "Ottawa",
+    "email": "embassy@egyptembassy.ca",
+    "address": "454 Laurier Avenue East, Ottawa, ON K1N 6R3"
+  },
+  {
+    "country": "El Salvador",
+    "city": "Ottawa",
+    "email": "info@elsalvador.ca",
+    "address": "209 Kent Street, Ottawa, ON K2P 1Z8"
+  },
+  {
+    "country": "Eritrea",
+    "city": "Ottawa",
+    "email": "emberi@embassyeritrea.org",
+    "address": "1708 New Hampshire Avenue NW, Washington, DC 20009"
+  },
+  {
+    "country": "Estonia",
+    "city": "Ottawa",
+    "email": "embassy.ottawa@mfa.ee",
+    "address": "260 Dalhousie Street, Suite 210, Ottawa, ON K1N 7E4"
+  },
+  {
+    "country": "Eswatini",
+    "city": "Ottawa",
+    "email": "swaziland@rogers.com",
+    "address": "1712 New Hampshire Avenue NW, Washington, DC 20009"
+  },
+  {
+    "country": "Ethiopia",
+    "city": "Ottawa",
+    "email": "info@ethioembassy.ca",
+    "address": "151 Slater Street, Suite 210, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Fiji",
+    "city": "Ottawa",
+    "email": "info@fijiembassy-dc.com",
+    "address": "1707 L Street NW, Suite 200, Washington, DC 20036"
+  },
+  {
+    "country": "Finland",
+    "city": "Ottawa",
+    "email": "sanomat.ott@formin.fi",
+    "address": "55 Metcalfe Street, Suite 850, Ottawa, ON K1P 6L5"
+  },
+  {
+    "country": "France",
+    "city": "Toronto",
+    "email": "info@consulfrance-toronto.org",
+    "address": "2 Bloor Street East, Suite 2200, Toronto, ON M4W 1A8"
+  },
+  {
+    "country": "Gabon",
+    "city": "Ottawa",
+    "email": "info@ambaconottawa.ca",
+    "address": "4 Range Road, Ottawa, ON K1N 8J5"
+  },
+  {
+    "country": "Gambia",
+    "city": "Ottawa",
+    "email": "gambiaembassy@bellnet.ca",
+    "address": "1155 15th Street NW, Suite 905, Washington, DC 20005"
+  },
+  {
+    "country": "Georgia",
+    "city": "Ottawa",
+    "email": "ottawa.emb@mfa.gov.ge",
+    "address": "130 Albert Street, Suite 1704, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Germany",
+    "city": "Toronto",
+    "email": "info@toronto.diplo.de",
+    "address": "2 Bloor Street East, 25th Floor, Toronto, ON M4W 1A8"
+  },
+  {
+    "country": "Ghana",
+    "city": "Ottawa",
+    "email": "info@ghc-ca.com",
+    "address": "153 Gilmour Street, Ottawa, ON K2P 0N8"
+  },
+  {
+    "country": "Greece",
+    "city": "Toronto",
+    "email": "grgencon.tor@mfa.gr",
+    "address": "365 Bloor Street East, Suite 1800, Toronto, ON M4W 3L4"
+  },
+  {
+    "country": "Guatemala",
+    "city": "Ottawa",
+    "email": "info@embaguate-canada.com",
+    "address": "130 Albert Street, Suite 1010, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Guinea",
+    "city": "Ottawa",
+    "email": "info@embassyofguinea.ca",
+    "address": "483 Clemow Avenue, Ottawa, ON K1S 2B3"
+  },
+  {
+    "country": "Guyana",
+    "city": "Ottawa",
+    "email": "guyanaottawa@rogers.com",
+    "address": "151 Slater Street, Suite 309, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Haiti",
+    "city": "Ottawa",
+    "email": "ambassade.ottawa@diplomatie.ht",
+    "address": "130 Albert Street, Suite 1409, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Honduras",
+    "city": "Ottawa",
+    "email": "info@embahonduras-canada.ca",
+    "address": "151 Slater Street, Suite 805, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Hungary",
+    "city": "Ottawa",
+    "email": "mission.ott@mfa.gov.hu",
+    "address": "299 Waverley Street, Ottawa, ON K2P 0V9"
+  },
+  {
+    "country": "Iceland",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.is",
+    "address": "360 Albert Street, Suite 710, Ottawa, ON K1R 7X7"
+  },
+  {
+    "country": "India",
+    "city": "Toronto",
+    "email": "cg.toronto@mea.gov.in",
+    "address": "365 Bloor Street East, Suite 1003, Toronto, ON M4W 3L4"
+  },
+  {
+    "country": "Indonesia",
+    "city": "Ottawa",
+    "email": "info@indonesia-ottawa.org",
+    "address": "55 Parkdale Avenue, Ottawa, ON K1Y 1E5"
+  },
+  {
+    "country": "Iran",
+    "city": "Ottawa",
+    "email": "iranemb.otw@mfa.gov.ir",
+    "address": "245 Metcalfe Street, Ottawa, ON K2P 2K2"
+  },
+  {
+    "country": "Iraq",
+    "city": "Ottawa",
+    "email": "info@iraqiembassy.ca",
+    "address": "215 McLeod Street, Ottawa, ON K2P 0Z8"
+  },
+  {
+    "country": "Ireland",
+    "city": "Ottawa",
+    "email": "ottawa@dfa.ie",
+    "address": "130 Albert Street, Suite 1105, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Israel",
+    "city": "Toronto",
+    "email": "consular@toronto.mfa.gov.il",
+    "address": "180 Bloor Street West, Suite 700, Toronto, ON M5S 2V6"
+  },
+  {
+    "country": "Italy",
+    "city": "Toronto",
+    "email": "consolato.toronto@esteri.it",
+    "address": "136 Beverley Street, Toronto, ON M5T 1Y5"
+  },
+  {
+    "country": "Jamaica",
+    "city": "Ottawa",
+    "email": "info@jhcottawa.ca",
+    "address": "275 Slater Street, Suite 800, Ottawa, ON K1P 5H9"
+  },
+  {
+    "country": "Japan",
+    "city": "Toronto",
+    "email": "info@tr.mofa.go.jp",
+    "address": "77 King Street West, Suite 3300, Toronto, ON M5K 1A1"
+  },
+  {
+    "country": "Jordan",
+    "city": "Ottawa",
+    "email": "ottawaembassy@mfa.gov.jo",
+    "address": "100 Bronson Avenue, Suite 701, Ottawa, ON K1R 6G8"
+  },
+  {
+    "country": "Kazakhstan",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.kz",
+    "address": "150 Metcalfe Street, Suite 1603, Ottawa, ON K2P 1P1"
+  },
+  {
+    "country": "Kenya",
+    "city": "Ottawa",
+    "email": "kenyaottawa@kenyahighcommission.ca",
+    "address": "415 Laurier Avenue East, Ottawa, ON K1N 6R4"
+  },
+  {
+    "country": "South Korea",
+    "city": "Toronto",
+    "email": "toronto@mofa.go.kr",
+    "address": "555 Avenue Road, Toronto, ON M4V 2J7"
+  },
+  {
+    "country": "Kosovo",
+    "city": "Ottawa",
+    "email": "embassy.canada@rks-gov.net",
+    "address": "130 Albert Street, Suite 1900, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Kuwait",
+    "city": "Ottawa",
+    "email": "info@kuwaitembassy.ca",
+    "address": "333 Sussex Drive, Ottawa, ON K1N 1J9"
+  },
+  {
+    "country": "Kyrgyzstan",
+    "city": "Ottawa",
+    "email": "kyrgyz.emb@gmail.com",
+    "address": "2360 Massachusetts Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Laos",
+    "city": "Ottawa",
+    "email": "laoembottawa@gmail.com",
+    "address": "2222 S Street NW, Washington, DC 20008"
+  },
+  {
+    "country": "Latvia",
+    "city": "Ottawa",
+    "email": "embassy.canada@mfa.gov.lv",
+    "address": "350 Sparks Street, Suite 1200, Ottawa, ON K1R 7S8"
+  },
+  {
+    "country": "Lebanon",
+    "city": "Ottawa",
+    "email": "info@lebanonembassy.ca",
+    "address": "640 Lyon Street, Ottawa, ON K1S 3Z5"
+  },
+  {
+    "country": "Lesotho",
+    "city": "Ottawa",
+    "email": "lesotho.ottawa@gov.ls",
+    "address": "2511 Massachusetts Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Liberia",
+    "city": "Ottawa",
+    "email": "info@embassyofliberiacanada.com",
+    "address": "5201 16th Street NW, Washington, DC 20011"
+  },
+  {
+    "country": "Libya",
+    "city": "Ottawa",
+    "email": "info@embassyoflibya.ca",
+    "address": "81 Metcalfe Street, Suite 1000, Ottawa, ON K1P 6K7"
+  },
+  {
+    "country": "Lithuania",
+    "city": "Ottawa",
+    "email": "info@lithuanianembassy.ca",
+    "address": "130 Albert Street, Suite 204, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Luxembourg",
+    "city": "Ottawa",
+    "email": "ottawa.amb@mae.etat.lu",
+    "address": "2200 Massachusetts Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Madagascar",
+    "city": "Ottawa",
+    "email": "ambamadcan@bellnet.ca",
+    "address": "3 Raymond Street, Ottawa, ON K1R 1A3"
+  },
+  {
+    "country": "Malawi",
+    "city": "Ottawa",
+    "email": "malawihighcommission@rogers.com",
+    "address": "7 Clemow Avenue, Ottawa, ON K1S 2A9"
+  },
+  {
+    "country": "Malaysia",
+    "city": "Ottawa",
+    "email": "mwottawa@kln.gov.my",
+    "address": "60 Boteler Street, Ottawa, ON K1N 8Y7"
+  },
+  {
+    "country": "Mali",
+    "city": "Ottawa",
+    "email": "ambamalicanada@bellnet.ca",
+    "address": "50 Goulburn Avenue, Ottawa, ON K1N 8C8"
+  },
+  {
+    "country": "Malta",
+    "city": "Ottawa",
+    "email": "maltahighcommission.ottawa@gov.mt",
+    "address": "2017 Connecticut Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Mauritania",
+    "city": "Ottawa",
+    "email": "ambarimottawa@gmail.com",
+    "address": "2129 Leroy Place NW, Washington, DC 20008"
+  },
+  {
+    "country": "Mauritius",
+    "city": "Ottawa",
+    "email": "mauritius.ottawa@mail.gov.mu",
+    "address": "1709 N Street NW, Washington, DC 20036"
+  },
+  {
+    "country": "Mexico",
+    "city": "Toronto",
+    "email": "infocons@consulmex.sre.gob.mx",
+    "address": "111 Avenue Road, Toronto, ON M5R 3J8"
+  },
+  {
+    "country": "Moldova",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.md",
+    "address": "2101 S Street NW, Washington, DC 20008"
+  },
+  {
+    "country": "Mongolia",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.gov.mn",
+    "address": "151 Slater Street, Suite 503, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Montenegro",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.gov.me",
+    "address": "1610 New Hampshire Avenue NW, Washington, DC 20009"
+  },
+  {
+    "country": "Morocco",
+    "city": "Ottawa",
+    "email": "ambmaroc@marocottawa.ca",
+    "address": "38 Range Road, Ottawa, ON K1N 8J4"
+  },
+  {
+    "country": "Mozambique",
+    "city": "Ottawa",
+    "email": "mozottawa@bellnet.ca",
+    "address": "1525 New Hampshire Avenue NW, Washington, DC 20036"
+  },
+  {
+    "country": "Myanmar",
+    "city": "Ottawa",
+    "email": "meottawa@mfa.gov.mm",
+    "address": "85 Range Road, Suite 902, Ottawa, ON K1N 8J6"
+  },
+  {
+    "country": "Namibia",
+    "city": "Ottawa",
+    "email": "namottawa@namibiahighcommission.ca",
+    "address": "1605 New Hampshire Avenue NW, Washington, DC 20009"
+  },
+  {
+    "country": "Nepal",
+    "city": "Ottawa",
+    "email": "info@nepalembassyottawa.ca",
+    "address": "408 Queen Street, Suite 510, Ottawa, ON K1R 5A7"
+  },
+  {
+    "country": "New Zealand",
+    "city": "Ottawa",
+    "email": "nzhcott@mfat.net",
+    "address": "150 Elgin Street, Suite 1200, Ottawa, ON K2P 1L4"
+  },
+  {
+    "country": "Nicaragua",
+    "city": "Ottawa",
+    "email": "consulado@embanic-canada.ca",
+    "address": "1627 New Hampshire Avenue NW, Washington, DC 20009"
+  },
+  {
+    "country": "Niger",
+    "city": "Ottawa",
+    "email": "ambassade.ottawa@yahoo.ca",
+    "address": "38 Blackburn Avenue, Ottawa, ON K1N 8A3"
+  },
+  {
+    "country": "Nigeria",
+    "city": "Ottawa",
+    "email": "info@nigeriahcottawa.ca",
+    "address": "295 Metcalfe Street, Ottawa, ON K2P 1R9"
+  },
+  {
+    "country": "North Macedonia",
+    "city": "Ottawa",
+    "email": "ottawa@mfa.gov.mk",
+    "address": "2129 Wyoming Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Norway",
+    "city": "Ottawa",
+    "email": "emb.ottawa@mfa.no",
+    "address": "150 Metcalfe Street, Suite 1300, Ottawa, ON K2P 1P1"
+  },
+  {
+    "country": "Oman",
+    "city": "Ottawa",
+    "email": "ottawa@fm.gov.om",
+    "address": "2535 Belmont Road NW, Washington, DC 20008"
+  },
+  {
+    "country": "Pakistan",
+    "city": "Ottawa",
+    "email": "parepottawa@rogers.com",
+    "address": "10 Range Road, Ottawa, ON K1N 8J3"
+  },
+  {
+    "country": "Panama",
+    "city": "Ottawa",
+    "email": "info@embassyofpanamacanada.com",
+    "address": "130 Albert Street, Suite 300, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Papua New Guinea",
+    "city": "Ottawa",
+    "email": "info@pnghighcommission.ca",
+    "address": "1779 Massachusetts Avenue NW, Suite 805, Washington, DC 20036"
+  },
+  {
+    "country": "Paraguay",
+    "city": "Ottawa",
+    "email": "embparcan@gmail.com",
+    "address": "151 Slater Street, Suite 401, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Peru",
+    "city": "Ottawa",
+    "email": "info@embassyofperu.ca",
+    "address": "130 Albert Street, Suite 1901, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Philippines",
+    "city": "Toronto",
+    "email": "torontopc@gmail.com",
+    "address": "111 Avenue Road, Toronto, ON M5R 3J8"
+  },
+  {
+    "country": "Poland",
+    "city": "Toronto",
+    "email": "toronto.info@msz.gov.pl",
+    "address": "2603 Lakeshore Boulevard West, Toronto, ON M8V 1G5"
+  },
+  {
+    "country": "Portugal",
+    "city": "Toronto",
+    "email": "mail@consulateportugaltoronto.com",
+    "address": "438 University Avenue, Suite 1400, Toronto, ON M5G 2K8"
+  },
+  {
+    "country": "Qatar",
+    "city": "Ottawa",
+    "email": "ottawa@mofa.gov.qa",
+    "address": "130 Albert Street, Suite 1200, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Romania",
+    "city": "Ottawa",
+    "email": "ottawa@mae.ro",
+    "address": "655 Rideau Street, Ottawa, ON K1N 6A3"
+  },
+  {
+    "country": "Rwanda",
+    "city": "Ottawa",
+    "email": "info@rwandahighcommission.ca",
+    "address": "294 Albert Street, Suite 600, Ottawa, ON K1P 6E6"
+  },
+  {
+    "country": "Saudi Arabia",
+    "city": "Ottawa",
+    "email": "caemb@mofa.gov.sa",
+    "address": "99 Bank Street, Suite 901, Ottawa, ON K1P 6B9"
+  },
+  {
+    "country": "Senegal",
+    "city": "Ottawa",
+    "email": "contact@ambasenottawa.ca",
+    "address": "57 Marlborough Avenue, Ottawa, ON K1N 8E8"
+  },
+  {
+    "country": "Serbia",
+    "city": "Ottawa",
+    "email": "embassy@serbiaottawa.org",
+    "address": "17 Blackburn Avenue, Ottawa, ON K1N 8A2"
+  },
+  {
+    "country": "Sierra Leone",
+    "city": "Ottawa",
+    "email": "info@slhc-ottawa.org",
+    "address": "1701 19th Street NW, Washington, DC 20009"
+  },
+  {
+    "country": "Singapore",
+    "city": "Ottawa",
+    "email": "singhc_ott@mfa.sg",
+    "address": "150 Elgin Street, Suite 1305, Ottawa, ON K2P 1L4"
+  },
+  {
+    "country": "Slovakia",
+    "city": "Ottawa",
+    "email": "emb.ottawa@mzv.sk",
+    "address": "50 Rideau Terrace, Ottawa, ON K1M 2A1"
+  },
+  {
+    "country": "Slovenia",
+    "city": "Ottawa",
+    "email": "vot@gov.si",
+    "address": "150 Metcalfe Street, Suite 2200, Ottawa, ON K2P 1P1"
+  },
+  {
+    "country": "Somalia",
+    "city": "Ottawa",
+    "email": "info@somaliaembassycanada.net",
+    "address": "21 Sussex Drive, Ottawa, ON K1M 1M8"
+  },
+  {
+    "country": "South Africa",
+    "city": "Ottawa",
+    "email": "ottawa.consular@dirco.gov.za",
+    "address": "15 Sussex Drive, Ottawa, ON K1M 1M8"
+  },
+  {
+    "country": "South Sudan",
+    "city": "Ottawa",
+    "email": "info@southsudanembassyottawa.ca",
+    "address": "1233 20th Street NW, Suite 602, Washington, DC 20036"
+  },
+  {
+    "country": "Spain",
+    "city": "Toronto",
+    "email": "cog.toronto@maec.es",
+    "address": "2 Bloor Street West, 34th Floor, Toronto, ON M4W 3E2"
+  },
+  {
+    "country": "Sri Lanka",
+    "city": "Ottawa",
+    "email": "slhcottawa@rogers.com",
+    "address": "333 Laurier Avenue West, Suite 1204, Ottawa, ON K1P 1C1"
+  },
+  {
+    "country": "Sudan",
+    "city": "Ottawa",
+    "email": "info@sudanembassy.ca",
+    "address": "354 Stewart Street, Ottawa, ON K1N 6K8"
+  },
+  {
+    "country": "Sweden",
+    "city": "Ottawa",
+    "email": "ambassaden.ottawa@gov.se",
+    "address": "377 Dalhousie Street, Ottawa, ON K1N 9N8"
+  },
+  {
+    "country": "Switzerland",
+    "city": "Toronto",
+    "email": "toronto@eda.admin.ch",
+    "address": "154 University Avenue, Suite 601, Toronto, ON M5H 3Y9"
+  },
+  {
+    "country": "Syria",
+    "city": "Ottawa",
+    "email": "info@syrianembassy.ca",
+    "address": "151 Slater Street, Suite 1000, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Tajikistan",
+    "city": "Ottawa",
+    "email": "tajemb.ottawa@gmail.com",
+    "address": "1005 New Hampshire Avenue NW, Washington, DC 20037"
+  },
+  {
+    "country": "Tanzania",
+    "city": "Ottawa",
+    "email": "tzrepottawa@rogers.com",
+    "address": "50 Range Road, Ottawa, ON K1N 8J4"
+  },
+  {
+    "country": "Thailand",
+    "city": "Ottawa",
+    "email": "info@thaiembassy.ca",
+    "address": "180 Island Park Drive, Ottawa, ON K1Y 0A2"
+  },
+  {
+    "country": "Togo",
+    "city": "Ottawa",
+    "email": "ambatogo.canada@yahoo.ca",
+    "address": "12 Range Road, Ottawa, ON K1N 8J3"
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "city": "Ottawa",
+    "email": "ottawa@foreign.gov.tt",
+    "address": "200 First Avenue, 3rd Floor, Ottawa, ON K1S 2G6"
+  },
+  {
+    "country": "Tunisia",
+    "city": "Ottawa",
+    "email": "at.ottawa@mfa.gov.tn",
+    "address": "515 O'Connor Street, Ottawa, ON K1S 3P8"
+  },
+  {
+    "country": "Turkey",
+    "city": "Ottawa",
+    "email": "embassy.ottawa@mfa.gov.tr",
+    "address": "197 Wurtemburg Street, Ottawa, ON K1N 8L9"
+  },
+  {
+    "country": "Turkmenistan",
+    "city": "Ottawa",
+    "email": "turkmenembassyus@verizon.net",
+    "address": "2207 Massachusetts Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Uganda",
+    "city": "Ottawa",
+    "email": "ottawa@mofa.go.ug",
+    "address": "231 Cobourg Street, Ottawa, ON K1N 8J2"
+  },
+  {
+    "country": "Ukraine",
+    "city": "Ottawa",
+    "email": "emb_ca@mfa.gov.ua",
+    "address": "310 Somerset Street West, Ottawa, ON K2P 0J9"
+  },
+  {
+    "country": "United Arab Emirates",
+    "city": "Ottawa",
+    "email": "ottawaembassy@mofa.gov.ae",
+    "address": "125 Boteler Street, Suite 700, Ottawa, ON K1N 0A4"
+  },
+  {
+    "country": "United Kingdom",
+    "city": "Toronto",
+    "email": "ukincanada@fcdo.gov.uk",
+    "address": "777 Bay Street, Suite 2800, Toronto, ON M5G 2G2"
+  },
+  {
+    "country": "United States",
+    "city": "Toronto",
+    "email": "TorontoACS@state.gov",
+    "address": "225 Simcoe Street, Toronto, ON M5G 1S4"
+  },
+  {
+    "country": "Uruguay",
+    "city": "Ottawa",
+    "email": "uruottawa@mrree.gub.uy",
+    "address": "130 Albert Street, Suite 1905, Ottawa, ON K1P 5G4"
+  },
+  {
+    "country": "Uzbekistan",
+    "city": "Ottawa",
+    "email": "info@uzbekembassy.ca",
+    "address": "1746 Massachusetts Avenue NW, Washington, DC 20036"
+  },
+  {
+    "country": "Venezuela",
+    "city": "Ottawa",
+    "email": "embavenez.canada@mppre.gob.ve",
+    "address": "32 Range Road, Ottawa, ON K1N 8J4"
+  },
+  {
+    "country": "Vietnam",
+    "city": "Ottawa",
+    "email": "vnemb.ca@mofa.gov.vn",
+    "address": "55 Mackay Street, Ottawa, ON K1M 2B2"
+  },
+  {
+    "country": "Yemen",
+    "city": "Ottawa",
+    "email": "info@yemenembassy.ca",
+    "address": "2319 Wyoming Avenue NW, Washington, DC 20008"
+  },
+  {
+    "country": "Zambia",
+    "city": "Ottawa",
+    "email": "info@zambiahc.ca",
+    "address": "151 Slater Street, Suite 205, Ottawa, ON K1P 5H3"
+  },
+  {
+    "country": "Zimbabwe",
+    "city": "Ottawa",
+    "email": "info@zimembassy-ottawa.ca",
+    "address": "332 Somerset Street West, Ottawa, ON K2P 0J9"
+  }
+]

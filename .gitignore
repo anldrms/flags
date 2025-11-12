@@ -12,10 +12,12 @@ ENV/
 *.log
 embassy_emails.log
 
-# Credentials (NEVER commit these!)
+# Credentials and Private Data (NEVER commit these!)
 credentials.json
 config.ini
 .env
+embassies_private.json
+email_template.txt
 
 # IDE
 .vscode/

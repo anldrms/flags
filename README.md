@@ -6,18 +6,21 @@ An automated system to send personalized flag request emails to embassies worldw
 
 This project helps you send polite, personalized requests to embassies in Canada (Toronto and Ottawa) asking for their national flags for your personal collection.
 
-**Excluded Countries:** Taiwan, Netherlands, Russia (as per your requirements)
+### Two Lists Available
 
-## Your Information
+1. **Public List** (`embassies_public.json`) - All countries
+2. **Private List** (`embassies_private.json`) - Excludes Taiwan, Netherlands, Russia
 
-- **Name:** Anil Baki Durmus
-- **Address:** 31 Valleyview Rd., L3T 6X6 Thornhill, Ontario, Canada
+**Note:** The private list is for personal use only and should not be shared publicly.
 
 ## Files
 
-- `embassies.json` - Complete list of ~190 embassies with email addresses
-- `email_template.txt` - Personalized email template (country name is replaced automatically)
+- `embassies_public.json` - Public embassy list (all countries)
+- `embassies_private.json` - Private embassy list (excludes Taiwan, Netherlands, Russia) - **DO NOT COMMIT TO PUBLIC REPO**
+- `email_template.txt` - Personalized email template with your information
+- `email_template_public.txt` - Generic email template (no personal info)
 - `send_flags_request.py` - Python script to send emails via ProtonMail
+- `check_embassies.py` - Utility to verify embassy lists
 - `README.md` - This file
 
 ## Prerequisites
@@ -64,8 +67,9 @@ When prompted:
 1. Enter your ProtonMail email address
 2. Enter your ProtonMail password or app password
 3. Select SMTP server option
-4. Choose **Y** for test mode
-5. Set delay between emails (5-10 seconds recommended)
+4. Choose list type (1=public, 2=private)
+5. Choose **Y** for test mode
+6. Set delay between emails (5-10 seconds recommended)
 
 ### Full Campaign
 
@@ -100,9 +104,9 @@ Follow the same prompts but choose **N** for test mode. This will send to all ~1
 
 Edit `email_template.txt` to change the message. Use `{{COUNTRY}}` as a placeholder for the country name.
 
-### Modify Embassy List
+### Modify Embassy Lists
 
-Edit `embassies.json` to add, remove, or update embassy information:
+Edit `embassies_public.json` or `embassies_private.json` to add, remove, or update embassy information:
 
 ```json
 {

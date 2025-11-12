@@ -48,9 +48,18 @@ class EmbassyEmailer:
         with open(template_path, 'r', encoding='utf-8') as f:
             return f.read()
 
-    def _load_embassies(self) -> List[Dict]:
-        """Load embassy list from JSON file"""
-        embassies_path = Path(__file__).parent / 'embassies.json'
+    def _load_embassies(self, list_type: str = 'public') -> List[Dict]:
+        """
+        Load embassy list from JSON file
+
+        Args:
+            list_type: 'public' or 'private' embassy list
+        """
+        if list_type == 'private':
+            embassies_path = Path(__file__).parent / 'embassies_private.json'
+        else:
+            embassies_path = Path(__file__).parent / 'embassies_public.json'
+
         with open(embassies_path, 'r', encoding='utf-8') as f:
             return json.load(f)
 
@@ -111,15 +120,16 @@ class EmbassyEmailer:
             logging.error(f"✗ Failed to send email to {country} ({to_email}): {str(e)}")
             return False
 
-    def send_bulk_emails(self, delay: int = 5, test_mode: bool = False):
+    def send_bulk_emails(self, delay: int = 5, test_mode: bool = False, list_type: str = 'public'):
         """
         Send emails to all embassies in the list
 
         Args:
             delay: Seconds to wait between emails (to avoid rate limiting)
             test_mode: If True, only send to first 3 embassies
+            list_type: 'public' or 'private' embassy list
         """
-        embassies = self._load_embassies()
+        embassies = self._load_embassies(list_type)
 
         if test_mode:
             embassies = embassies[:3]
@@ -184,6 +194,13 @@ def main():
         smtp_port = int(input("SMTP port: ").strip())
 
     print()
+    print("Embassy list type:")
+    print("1. Public list (all countries)")
+    print("2. Private list (excludes Taiwan, Netherlands, Russia)")
+    list_choice = input("Select list (1-2): ").strip()
+    list_type = 'private' if list_choice == '2' else 'public'
+
+    print()
     test_mode = input("Run in TEST mode? (only send to 3 embassies) [y/N]: ").strip().lower() == 'y'
 
     if not test_mode:
@@ -202,7 +219,7 @@ def main():
 
     # Create emailer and send
     emailer = EmbassyEmailer(smtp_server, smtp_port, email, password)
-    emailer.send_bulk_emails(delay=delay, test_mode=test_mode)
+    emailer.send_bulk_emails(delay=delay, test_mode=test_mode, list_type=list_type)
 
 
 if __name__ == "__main__":
